@@ -1,7 +1,10 @@
 export default function EditorPage() {
   return (
     <>
-      <h1>Editor Page</h1>
+      <div className="aside">
+        
+      </div>
+      <div className="editerWrap">Editer goes here</div>
     </>
   );
 }
